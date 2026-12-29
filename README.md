@@ -1,7 +1,3 @@
-# Kristi Shqau
-
-Full-stack software engineer based in Tirana, Albania.
-
 I build reliable web applications and backend services, working across frontend interfaces, APIs, databases, system integrations, automated testing, and delivery pipelines. My experience includes enterprise application development, real-time workflows, and the modernization of existing systems.
 
 I value clear architecture, maintainable code, security, and practical solutions to complex business problems. I am comfortable learning new technologies when they are the right fit for the system.
